@@ -1,0 +1,29 @@
+[
+  {
+    "id": "MED-001",
+    "nombreCompleto": "Andres Felipe Moreno",
+    "documento": "79456123",
+    "registroMedico": "RM-45872",
+    "especialidad": "Radiologia",
+    "correo": "andres.moreno@clinica.com",
+    "telefono": "3104567890"
+  },
+  {
+    "id": "MED-002",
+    "nombreCompleto": "Claudia Marcela Suarez",
+    "documento": "52346789",
+    "registroMedico": "RM-55211",
+    "especialidad": "Cirugia General",
+    "correo": "claudia.suarez@clinica.com",
+    "telefono": "3116549870"
+  },
+  {
+    "id": "MED-003",
+    "nombreCompleto": "Javier Antonio Rojas",
+    "documento": "91234567",
+    "registroMedico": "RM-60198",
+    "especialidad": "Medicina Interna",
+    "correo": "javier.rojas@clinica.com",
+    "telefono": "3203344556"
+  }
+]
